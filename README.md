@@ -6,16 +6,7 @@
 
 ## 下载
 
-点击这里下载 Wildernether: [下载 Wildernether](https://builds.guizhanss.net/SlimefunGuguProject/Wildernether/master)
-
-<p align="center">
-  <a href="https://github.com/SlimefunGuguProject/Wildernether/actions/workflows/maven.yml">
-    <img src="https://github.com/SlimefunGuguProject/Wildernether/actions/workflows/maven.yml/badge.svg" alt="Java CI"/>
-  </a>
-  <a href="https://builds.guizhanss.net/SlimefunGuguProject/Wildernether/master">
-    <img src="https://builds.guizhanss.net/f/SlimefunGuguProject/Wildernether/master/badge.svg" alt="Build status"/>
-  </a>
-</p>
+[下载 Wildernether](https://resources.guizhanss.com/plugin/Wildernether)
 
 ## Credits
 
